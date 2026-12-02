@@ -1,0 +1,19 @@
+{
+  "name": "accounting-app",
+  "version": "1.0.0",
+  "description": "Node.js port of the legacy COBOL Account Management System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
